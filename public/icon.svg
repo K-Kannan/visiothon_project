@@ -1,0 +1,36 @@
+<svg width="512" height="512" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="solarRainbowGrad" x1="10" y1="90" x2="110" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="20%" stop-color="#F97316" />
+      <stop offset="40%" stop-color="#EC4899" />
+      <stop offset="60%" stop-color="#8B5CF6" />
+      <stop offset="80%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="panelGlassGrad" x1="25" y1="45" x2="85" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="55%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="waterDropGrad" x1="72" y1="54" x2="102" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="#FFFFFF" />
+  <rect x="6" y="6" width="108" height="108" rx="28" stroke="url(#solarRainbowGrad)" stroke-width="5" />
+  <path d="M24 62C24 41.0132 41.0132 24 62 24C80.5 24 95.9 37.2 99.3 54.7" stroke="url(#solarRainbowGrad)" stroke-width="7" stroke-linecap="round" />
+  <circle cx="48" cy="40" r="10" fill="#F59E0B" />
+  <circle cx="48" cy="40" r="14" stroke="#F97316" stroke-width="2" stroke-dasharray="3 4" />
+  <g transform="rotate(-8 54 74)">
+    <rect x="24" y="54" width="58" height="38" rx="7" fill="url(#panelGlassGrad)" stroke="#6366F1" stroke-width="2.5" />
+    <line x1="43" y1="55" x2="43" y2="91" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <line x1="63" y1="55" x2="63" y2="91" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <line x1="25" y1="67" x2="81" y2="67" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <line x1="25" y1="79" x2="81" y2="79" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+  </g>
+  <path d="M87 56C87 56 101 73.2 101 83.5C101 91.232 94.732 97.5 87 97.5C79.268 97.5 73 91.232 73 83.5C73 73.2 87 56 87 56Z" fill="url(#waterDropGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+  <path d="M81 82C81 85.5 83.5 88.5 86.5 89" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+</svg>
