@@ -472,14 +472,16 @@ export default function App() {
       path: '/v1/user/nodes/params',
       method: 'PUT',
       headers: { Authorization: token },
-      body: {
-        node_id: nodeId,
-        payload: {
-          [deviceName]: {
-            [paramName]: Boolean(turnOn)
+      body: [
+        {
+          node_id: nodeId,
+          payload: {
+            [deviceName]: {
+              [paramName]: Boolean(turnOn)
+            }
           }
         }
-      }
+      ]
     });
   };
 
